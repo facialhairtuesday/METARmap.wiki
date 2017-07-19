@@ -1,3 +1,3 @@
-Welcome to the METARmap wiki!
+#Welcome to the METARmap wiki!#
 
-[Parts List]
+* [Parts List](https://github.com/facialhairtuesday/METARmap/wiki/Parts-List)
