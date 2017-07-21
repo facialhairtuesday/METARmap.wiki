@@ -3,3 +3,6 @@
 Everything you need to build your own METARmap can be found here.
 
 * [Parts List](https://github.com/facialhairtuesday/METARmap/wiki/Parts-List)
+* [Assembling the Control Board](https://github.com/facialhairtuesday/METARmap/wiki/Assembling-Control-Board)
+* [Installing Software on the RPi](https://github.com/facialhairtuesday/METARmap/wiki/https://github.com/facialhairtuesday/METARmap/wiki/Installing-Software-on-RPi)
+* [Wiring Instructions](https://github.com/facialhairtuesday/METARmap/wiki/Wiring-Instructions)
