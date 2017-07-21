@@ -17,3 +17,6 @@
 
 ### Paper Goods ###
 * Aviation Chart.  VFR Sectional or TAC chart work well, but anything is fine.
+
+### Wood ###
+* Wood to build a picture Frame and/or Box to mount all of the components
