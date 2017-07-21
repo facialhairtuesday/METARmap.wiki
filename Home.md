@@ -7,3 +7,4 @@ Everything you need to build your own METARmap can be found here.  Some basic el
 * [Customizing your METARmap](https://github.com/facialhairtuesday/METARmap/wiki/Customizing-your-METARmap)
 * [Assembling the Control Board](https://github.com/facialhairtuesday/METARmap/wiki/Assembling-Control-Board)
 * [Wiring Instructions](https://github.com/facialhairtuesday/METARmap/wiki/Wiring-Instructions)
+* [Building your METARmap](https://github.com/facialhairtuesday/METARmap/wiki/Building-your-METARmap)
