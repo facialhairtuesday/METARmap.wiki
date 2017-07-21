@@ -10,3 +10,5 @@
 [[Assembling Control Board]]
 
 [[Wiring Instructions]]
+
+[[Building your METARmap]]
