@@ -6,7 +6,8 @@
 * 5V Power Supply.  Each NeoPixel can pull 60mA at maximum brightness.  You will never use them in this manner, so ~30mA per NeoPixel is a safe assumption.  Your power requirements will depend on how many NeoPixels you are powering.  A [5V 4A Switching Power Supply](https://www.adafruit.com/product/1466) will provide plenty of power unless you're using a LOT of NeoPixels. 
 * [Control Board]() to connect everything and drive the NeoPixels.
 
-#### Electronics Parts for the board ####
+#### Electronics for the board ####
+* 1x [74AHCT125 Quad Level-Shifter](https://www.adafruit.com/product/1787)
 * 1x [DC Barrel Jack](https://octopart.com/search?q=PJ-102ah)
 * 1x [1000uF 6.3V Capacitor](https://octopart.com/search?q=NRSS102M6.3V8X11.5F)
 * 1x [3-position Screw Terminal](https://octopart.com/search?q=282834-3) or [3x1 Right Angle Pin Header(https://octopart.com/search?q=MTSW-103-07-T-S-130-RA)
