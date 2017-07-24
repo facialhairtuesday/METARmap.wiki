@@ -6,8 +6,14 @@ These instructions will get you from a blank SD card to a running METARmap.
 2. Download [Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/) from the Raspberry Pi website.
 3. Download [Etcher](https://etcher.io/) and install on your computer.  Run when it's installed.
 4. Select the zip file of the Jessie Lite download, select the MicroSD Card, and flash to the card with Etcher.
-5. If the OS was burned successfully, you should see a folder named "Boot" on your SD card.  There are three files you need to create/edit
-    1. T
+5. Follow the steps [here](https://learn.adafruit.com/raspberry-pi-zero-creation/text-file-editing) to setup the RPi to connect to your wireless network.
+6. Move the SC card to the RPi, plug in the RPi, and check to see if the LED turns on.  In a minute or two, check to make sure the RPi is connected to the internet.  On your computer, go into the terminal and type "ping raspberrypi" (without the quotes). If the RPi is connected, you should see an IP address pop up from your local network (192....)
+
+### SSH Into Raspberry Pi ###
+1. Download and install [PuTTy](http://www.putty.org/)
+2. Under "Host Name or IP Address", type in "raspberrypi" (no quotes) or the IP address from the ping
+3. A terminal window will open and you should connect to your RPi.  The default user name is "pi", and the password is "raspberry".
+4. If you are so inclined, change the password on your raspberry pi.  When you're logged in, type _passwd_, and hit enter
 
   Follow instructions [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) to install on RPi
 
