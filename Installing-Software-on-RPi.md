@@ -13,10 +13,14 @@ These instructions will get you from a blank SD card to a running METARmap.
 1. Download and install [PuTTy](http://www.putty.org/)
 2. Under "Host Name or IP Address", type in _raspberrypi_ or the IP address from the ping
 3. A terminal window will open and you should connect to your RPi.  The default user name is _pi_, and the password is _raspberry_.  When you're typing in the password, the characters will not show up on the screen, just type it in and hit enter.
-4. If you are so inclined, change the password on your raspberry pi.  When you're logged in, type in _passwd_, and hit enter. You will be prompted to enter your current password, then the new password, then retype the new password.  Remember the password, you will need it to log in next time.
-5. Run a system update with the following code:
+4. Run a system update with the following code:
     * _sudo apt-get update_
     * _sudo apt-get upgrade_
+5. 4. If you are so inclined, change the password on your raspberry pi in the Configuration Tool.  Type in _sudo raspi- config_ and use the "Change User Password" option.  You can also change the timezone, hostname, keyboard layout, etc. if you want.
 
-  Follow instructions [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) to install on RPi
+### Compile and Install rpi_ws281x Library ###
+1. Follow the instructions [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) to install the library.  You can check to make sure everything is working correctly after you get everything wired up using this library.
+
+### Download the METARmap code ###
+1. Type _git clone https://github.com/facialhairtuesday/METARmap.git_ and hit enter.  This will automatically download the METARmap code onto your RPi.
 
