@@ -15,8 +15,8 @@ These instructions will get you from a blank SD card to a running METARmap.
 3. A terminal window will open and you should connect to your RPi.  The default user name is _pi_, and the password is _raspberry_.  When you're typing in the password, the characters will not show up on the screen, just type it in and hit enter.
 4. If you are so inclined, change the password on your raspberry pi.  When you're logged in, type in _passwd_, and hit enter. You will be prompted to enter your current password, then the new password, then retype the new password.  Remember the password, you will need it to log in next time.
 5. Run a system update with the following code:
-    sudo apt-get update
-    sudo apt-get upgrade
+    * _sudo apt-get update_
+    * _sudo apt-get upgrade_
 
   Follow instructions [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) to install on RPi
 
