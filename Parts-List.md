@@ -1,4 +1,3 @@
-# METARmap Parts List: #
 This is all of the parts you'll need to build a METARmap.  Equivalent parts can be substituted as desired.  All components on the control board are through-hole mounted for ease of assembly, with the exception of one SMD Capacitor (it was a late addition to the board, and it was easier to throw on this way...)
 
 ### Control Board and Electronics ###
