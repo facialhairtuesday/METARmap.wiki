@@ -22,7 +22,8 @@ The code is set up to have the LEDs be brighter during the day, and dimmer at ni
     * If you would like the LEDs to be off at night, set dim_fraction = 0
 
 #### Update Frequency ####
-"time_to_pause" is the time (in seconds) that the program will pause before running again to check for a new METAR.  Given the update frequency of METARs, you do not need to check this constantly.  The default value (600) will pause for 600 seconds (10 minutes).  Increasing this value will result in a longer pause between checks.  _Minimum value is 600._
+"time_to_pause" is the time (in seconds) that the program will wait before running again to check for a new METAR.  Given the update frequency of METARs, you do not need to check this constantly.
+* The default value (600) will pause for 600 seconds (10 minutes).  Increasing this value will result in a longer pause between checks.  _Minimum value is 600._
 
 #### Saving your Changes ####
 * Press _CTRL-X_, then _ENTER_
