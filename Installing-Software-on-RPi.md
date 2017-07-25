@@ -9,7 +9,7 @@ _This is "Raspberry Pi 101" stuff, because I know how frustrating it can be to f
 3. Download [Etcher](https://etcher.io/) and install on your computer.  Run when it's installed.
 4. Select the zip file of the Jessie Lite download, select the MicroSD Card, and flash to the card with Etcher.
 5. Follow the steps [here](https://learn.adafruit.com/raspberry-pi-zero-creation/text-file-editing) to setup the RPi to connect to your wireless network.
-6. Move the SC card to the RPi, plug in the RPi, and check to see if the LED turns on.  In a minute or two, check to make sure the RPi is connected to the internet.  On your computer, go into the terminal and type _ping raspberrypi_. If the RPi is connected, you should see an IP address pop up from your local network (192....)
+6. Move the SD card to the RPi, plug in the RPi, and check to see if the LED turns on.  In a minute or two, check to make sure the RPi is connected to the internet.  On your computer, go into the terminal and type _ping raspberrypi_. If the RPi is connected, you should see an IP address pop up from your local network (192....)
 
 ### SSH Into Raspberry Pi ###
 1. Download and install [PuTTy](http://www.putty.org/)
