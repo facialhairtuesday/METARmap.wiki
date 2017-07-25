@@ -1,4 +1,4 @@
-* Make sure SSH connection to Raspberry Pi is still active.  Type _dir_ and hit "Enter".  This will give you a list of the files on your Raspberry Pi.  You should see a file named "metarmap.py"
+* Make sure SSH connection to Raspberry Pi is still active.  Type _dir_ and hit "Enter".  This will give you a list of the files on your Raspberry Pi.  You should see a file named "metarmap.py".  This means that the METARmap code has successfully loaded onto your Raspberry Pi.
 * Type _nano metarmap.py_ and hit enter.  This will load the text of METARmap code.  Use arrow keys to navigate.  Mouse scrolling, etc. will not work.
 * The very top section of code, labeled __"CODE TO CUSTOMIZE YOUR METARMAP"__ contains three sections
     * Airport List
@@ -23,3 +23,8 @@ The code is set up to have the LEDs be brighter during the day, and dimmer at ni
 
 #### Update Frequency ####
 "time_to_pause" is the time (in seconds) that the program will pause before running again to check for a new METAR.  Given the update frequency of METARs, you do not need to check this constantly.  The default value (600) will pause for 600 seconds (10 minutes).  Increasing this value will result in a longer pause between checks.  _Minimum value is 600._
+
+#### Saving your Changes ####
+* Press _CTRL-X_, then _ENTER_
+* Press _SHIFT-Y_, then _ENTER_
+* Press _ENTER_
