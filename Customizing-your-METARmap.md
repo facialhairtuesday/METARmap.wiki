@@ -3,4 +3,4 @@
 * The very top section of code, labeled __"CODE TO CUSTOMIZE YOUR METARMAP"__ contains two sections
     * Airport List
     * Brightness Setting Code
-* Under "Airport List", delete the airport codes inside the brackets (["KBOS, "KBED", etc...]).  Replace with your airports.  Each airport ICAO code (K---) should be inside quotes ("K---") and separated by a comma. __ _NOTE _ __
+* Under "Airport List", delete the airport codes inside the brackets (["KBOS, "KBED", etc...]).  Replace with your airports.  Each airport ICAO code (K---) should be inside quotes ("K---") and separated by a comma. __*NOTE*__
