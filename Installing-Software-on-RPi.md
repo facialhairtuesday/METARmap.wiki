@@ -1,4 +1,4 @@
-These instructions will get you from a blank SD card to a running METARmap.
+These instructions will get you from a blank SD card to a running METARmap.  This is deliberately basis "Raspberry Pi 101" stuff, because I know how frustrating it can be to find all of this info.  I'm not a programmer, so it took me a while to figure all of this out in the first place.
 
 ### Install Raspbian Jessie Lite on SD Card ###
 #### For Windows Users ####
