@@ -24,5 +24,5 @@ The code is set up to have the LEDs be brighter during the day, and dimmer at ni
 
 ### Saving your Changes ###
 * Press _CTRL-X_
-* Press _SHIFT-Y_
+* Press _Y_
 * Press _ENTER_
