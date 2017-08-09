@@ -18,6 +18,7 @@ This is all of the parts you'll need to build a METARmap.  Equivalent parts can 
 
 ### Paper Goods ###
 * Aviation Chart.  [VFR Sectional](https://www.sportys.com/pilotshop/vfr-sectional-chart.html) or [TAC chart](https://www.sportys.com/pilotshop/vfr-terminal-area-chart.html) work well.
+* Full-size download of Aviation Chart.  [VFR Charts from FAA](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/)
 
 ### Wood ###
 * Wood to build a picture Frame and/or Box to mount all of the components
