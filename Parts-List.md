@@ -11,7 +11,7 @@ This is all of the parts you'll need to build a METARmap.  Equivalent parts can 
 * 1x [74AHCT125 Quad Level-Shifter](https://www.adafruit.com/product/1787)
 * 1x [DC Barrel Jack](https://octopart.com/search?q=PJ-102ah). Make sure the center pin matches the power supply you get.
 * 1x [1000uF 6.3V Capacitor](https://octopart.com/search?q=NRSS102M6.3V8X11.5F).
-* 1x [3-position Screw Terminal](https://octopart.com/search?q=282834-3) or [3x1 Right Angle Pin Header(https://octopart.com/search?q=MTSW-103-07-T-S-130-RA).
+* 1x [3-position Screw Terminal](https://octopart.com/search?q=282834-3) or [3x1 Right Angle Pin Header](https://octopart.com/search?q=MTSW-103-07-T-S-130-RA).
 * 1x [2X20 Straight Female Socket Strip](https://octopart.com/search?q=76342-320LF). May be included with your RPi
 * 1x [2x20 Straight Male Pin Header](https://octopart.com/search?q=PREC020DAAN-RC). May be included with your RPi.
 * 1x [0.1uF 10V 1206 SMD Ceramic Capacitor](https://octopart.com/vj1206y104jxqcw1bc-vishay-44722639)
