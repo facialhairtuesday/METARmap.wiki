@@ -2,6 +2,8 @@ These instructions will get you from a blank SD card to a running METARmap.
 
 _This is "Raspberry Pi 101" stuff, because I know how frustrating it can be to find all of this info.  I'm not a programmer, so it took me a while to figure all of this out in the first place.  I'm also sure that there are better ways to do this, so if you have an improvement, let me know._
 
+All code to type in is in _italics_.
+
 ### Install Raspbian Jessie Lite on SD Card ###
 #### For Windows Users ####
 1. Insert your MicroSD card into your computer.
