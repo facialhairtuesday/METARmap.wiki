@@ -29,3 +29,6 @@ All code to type in is in _italics_.
 1. Type _cd_ and hit _ENTER_ to take you back to the root directory.
 1. Type in _git clone https://github.com/facialhairtuesday/METARmap.git_ and hit enter.  This will automatically download the METARmap code onto your RPi.
 
+### Set to auto start ###
+1. http://www.raspberrypi-spy.co.uk/2015/02/how-to-autorun-a-python-script-on-raspberry-pi-boot/
+
