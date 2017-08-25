@@ -29,8 +29,14 @@ All code to type in is in _italics_.
 
 ### Download the METARmap code ###
 1. Type _cd_ and hit _ENTER_ to take you back to the root directory.
-1. Type in _git clone https://github.com/facialhairtuesday/METARmap.git_ and hit enter.  This will automatically download the METARmap code onto your RPi.
+2. Type in _git clone https://github.com/facialhairtuesday/METARmap.git_ and hit enter.  This will automatically download the METARmap code onto your RPi.
 
 ### Set to auto start ###
-1. http://www.raspberrypi-spy.co.uk/2015/02/how-to-autorun-a-python-script-on-raspberry-pi-boot/
+If you want, you can set your RPi to automatically run the METARmap code on startup.  To do so:
+1. Type _sudo nano /etc/profile_ and hit enter.
+2. Scroll to the bottom and add the following line: _sudo python /home/pi/METARmap/metarmap.py_
+3. Hit "Ctrl+x" to exit, then "Y", followed by enter twice.
+
+
+http://www.raspberrypi-spy.co.uk/2015/02/how-to-autorun-a-python-script-on-raspberry-pi-boot/
 
