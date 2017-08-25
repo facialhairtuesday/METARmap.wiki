@@ -20,7 +20,7 @@ All code to type in is in _italics_.
 4. Run a system update with the following code:
     * _sudo apt-get update_
     * _sudo apt-get upgrade_
-5. 4. If you are so inclined, change the password on your raspberry pi in the Configuration Tool.  Type in _sudo raspi- config_ and use the "Change User Password" option.  You can also change the timezone, hostname, keyboard layout, etc. if you want.
+5. If you are so inclined, change the password on your raspberry pi in the Configuration Tool.  Type in _sudo raspi- config_ and use the "Change User Password" option.  You can also change the timezone, hostname, keyboard layout, etc. if you want.
 
 ### Compile and Install rpi_ws281x Library ###
 1. Follow the instructions [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) to install the library.  You can check to make sure everything is working correctly after you get everything wired up using this library.
