@@ -29,7 +29,7 @@ __Everything below here is done in the SSH window/on the RPi__
 1. Follow the instructions [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) to install the library.  You can check to make sure everything is working correctly after you get everything wired up using this library.
 
 ### Download the METARmap code ###
-1. Type _cd_ and hit _ENTER_ to take you back to the root directory.
+1. Type _cd_ and hit _ENTER_ to take you back to the root directory of the Pi.
 2. Type in _git clone https://github.com/facialhairtuesday/METARmap.git_ and hit enter.  This will automatically download the METARmap code onto your RPi.
 
 ### Set to auto start ###
