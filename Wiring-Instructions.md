@@ -1,4 +1,8 @@
 ### NeoPixels ###
 NeoPixels allow for a very large number of LEDs to be driven by a single GPIO pin on the Raspberry Pi.  When you are connecting to the NeoPixels, ensure that the order matches the airport list in your code.
 
-Follow the steps shown [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/wiring) for wiring of your METARmap.  You want the first section, labeled __*Level-converter Chip Wiring*__.  When you are connecting to the NeoPixels
+If you're not going to use the METARmap control board, follow the steps shown [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/wiring) for wiring of your METARmap.  You want the first section, labeled __*Level-converter Chip Wiring*__.  When you are connecting to the NeoPixels.
+
+If you are using the control board, You only need to connect wires from the control board to the first NeoPixel, and then between the NeoPixels.
+
+![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/f1b857f0261820cb584b78f6fa67e738.png)
