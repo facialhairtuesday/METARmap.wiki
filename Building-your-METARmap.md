@@ -1,1 +1,1 @@
-Steps
+In order to locate the LEDs in the right 
