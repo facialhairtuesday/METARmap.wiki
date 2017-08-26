@@ -1,4 +1,8 @@
-* Make sure SSH connection to Raspberry Pi is still active.  Type _dir_ and hit "Enter".  This will give you a list of the files on your Raspberry Pi.  You should see a file named "metarmap.py".  This means that the METARmap code has successfully loaded onto your Raspberry Pi.
+* Make sure the SSH connection to Raspberry Pi is still active.
+    * Type in _cd_ and hit ENTER
+    * Type in _cd METARmap_ and hit ENTER
+    * Type in _dir_ and hit "Enter".  
+This will give you a list of the files on your Raspberry Pi.  You should see a file named "metarmap.py".  This means that the METARmap code has successfully loaded onto your Raspberry Pi.
 * Type _nano metarmap.py_ and hit enter.  This will load the text of METARmap code.  Use arrow keys to navigate.  Mouse scrolling, etc. will not work.
 * The very top section of code, labeled __"CODE TO CUSTOMIZE YOUR METARMAP"__ contains three sections
     * Airport List
