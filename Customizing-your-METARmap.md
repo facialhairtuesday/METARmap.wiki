@@ -19,6 +19,7 @@ The code is set up to have the LEDs be brighter during the day, and dimmer at ni
 * "nite" is the time at which the LEDs will go to their dim setting. _Default value is 22 (i.e. 2200)_.
 
 ### Saving your Changes ###
+After you have entered your airports and changed the time code (if desired), to save your changes:
 * Press _CTRL-X_
 * Press _Y_
 * Press _ENTER_
