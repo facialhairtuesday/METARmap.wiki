@@ -17,6 +17,7 @@ __All code to type in is in _italics_.  You'll need to hit ENTER after every lin
 1. Download and install [PuTTy](http://www.putty.org/)
 2. Under "Host Name or IP Address", type in _raspberrypi_ or the IP address from the ping and click "Open"
 3. A terminal window will open and you should connect to your RPi.  The default user name is _pi_, and the password is _raspberry_.  When you're typing in the password, the characters will not show up on the screen, just type it in and hit enter.
+__Everything below here is done in the SSH window/on the RPi__
 4. Run a system update with the following code:
     * _sudo apt-get update_
     * _sudo apt-get upgrade_
