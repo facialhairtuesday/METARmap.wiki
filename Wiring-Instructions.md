@@ -6,4 +6,5 @@ If you're not going to use the METARmap control board, follow the steps shown [h
 If you are using the control board, You only need to connect wires from the control board to the first NeoPixel, and then between the NeoPixels.
 
 On the right side of the board (in the area marked J4), you will have either a 3-pin header or a 3-position screw terminal block.  The top position as shown in the picture below is for your +5V wire, the middle position is for your GND wire, and the bottom position is for your signal wire.
+
 ![Unpopulated METARmap Control Board](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/f1b857f0261820cb584b78f6fa67e738.png)
