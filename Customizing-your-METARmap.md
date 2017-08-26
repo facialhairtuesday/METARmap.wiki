@@ -14,9 +14,10 @@ This is the list of airports that you will be including in your METARmap.  It is
     * __*NOTE:*__ The airports MUST be in the list in the same order that you will connect the wires to the LEDs.  This will require some planning ahead of time,.
 
 ### Brightness Settings ###
-The code is set up to have the LEDs be brighter during the day, and dimmer at night.  All times used are local, and it is only the hour.
-* "morn" is the time at which the LEDs will go to their bright setting.  _Default value is 7 (i.e. 0700)_.
-* "nite" is the time at which the LEDs will go to their dim setting. _Default value is 22 (i.e. 2200)_.
+The code is set up to have the LEDs be brighter during the day, and dimmer at night.  All times used are UTC, and it is only the hour.
+* "morn" is the local time (hour only) at which the LEDs will go to their bright setting.  _Default value is 7 (i.e. 0700)_.
+* "nite" is the local time (hour only) at which the LEDs will go to their dim setting. _Default value is 22 (i.e. 2200)_.
+* "timezone" is the timezone adjustment to convert from UTC (Zulu time) to your local time.  Value will be positive if you are ahead of UTC and negative if you are behind UTC.  (i.e. EDT is UTC-4, so timezone will be set to -4)
 
 ### Saving your Changes ###
 After you have entered your airports and changed the time code (if desired), to save your changes:
