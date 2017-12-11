@@ -1,1 +1,1 @@
-In order to locate the LEDs in the right 
+Used GIMP or photoshop to find high-precision coordinates of the airports on the map, so I know where to drill the holes for the LEDs  Can also just temporarily put the map on the backing, poke a pin through the map to figure out where the holes should be, and drill there
