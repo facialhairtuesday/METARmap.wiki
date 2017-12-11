@@ -1,7 +1,5 @@
 These instructions will get you from a blank SD card to a running METARmap.  
 
-_This is "Raspberry Pi 101" stuff, because I know how frustrating it can be to find all of this info.  I'm not a programmer, so it took me a while to figure all of this out in the first place.  I'm also sure that there are better ways to do this, but this worked for me.  If you already know what you're doing with a Raspberry Pi, most of this won't be necessary for you._ 
-
 __All code to type in is in _italics_.  You'll need to hit ENTER after every line of code to execute it (obviously....?)__
 
 ### Install Raspbian Lite on SD Card ###
