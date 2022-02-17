@@ -5,11 +5,8 @@ __All code to type in is in _italics_.  You'll need to hit ENTER after every lin
 ### Install Raspbian Lite on SD Card ###
 
 1. Insert your MicroSD card into your computer.
-2. Download [Raspbian Lite](https://www.raspberrypi.org/downloads/raspbian/) from the Raspberry Pi website.
-3. Download [Etcher](https://etcher.io/) and install on your computer.  Run when it's installed.
-4. Select the zip file of the Raspbian Lite download, select the MicroSD Card, and flash to the card with Etcher.
-5. Follow the steps [here](https://learn.adafruit.com/raspberry-pi-zero-creation/text-file-editing) to setup the RPi to connect to your wireless network.
-6. Move the SD card to the RPi, plug in the RPi, and check to see if the LED turns on.  In a minute or two, check to make sure the RPi is connected to the internet.  On your computer, go into the terminal and type _ping raspberrypi_. If the RPi is connected, you should see an IP address pop up from your local network (192....)
+2. Download [Raspberry Pi OS](https://www.raspberrypi.com/software/) from the Raspberry Pi website and install.
+3. Move the SD card to the RPi, plug in the RPi, and check to see if the LED turns on.  In a minute or two, check to make sure the RPi is connected to the internet.  On your computer, go into the terminal and type _ping raspberrypi_ (or whatever you set local.host name to). If the RPi is connected, you should see an IP address pop up from your local network (192....)
 
 ### SSH Into Raspberry Pi ###
 1. Download and install [PuTTy](http://www.putty.org/)
