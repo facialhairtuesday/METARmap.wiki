@@ -21,7 +21,7 @@ __Everything below here is done in the SSH window/on the RPi__
 
 
 ### Compile and Install rpi_ws281x Library ###
-1. Follow the instructions [here](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) to install the library.  You can check to make sure everything is working correctly after you get everything wired up using this library.
+1. Follow the instructions [here](https://learn.adafruit.com/adafruit-neopixel-uberguide/python-circuitpython) to install the library.  You can check to make sure everything is working correctly after you get everything wired up using this library.
 
 ### Download the METARmap code ###
 1. Type _cd_ and hit _ENTER_ to take you back to the root directory of the Pi.
